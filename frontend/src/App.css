@@ -1,0 +1,102 @@
+:root {
+  --form-primary: #6366f1;
+  --form-primary-dark: #4f46e5;
+  --form-border: #dfe3eb;
+  --form-text: #1f2937;
+  --form-muted: #6b7280;
+  --form-bg: #f8fafc;
+}
+
+form {
+  width: min(100%, 480px);
+  margin: 48px auto;
+  padding: 32px;
+  border: 1px solid rgba(99, 102, 241, 0.12);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(31, 41, 55, 0.12);
+}
+
+form h1,
+form h2,
+form h3 {
+  margin: 0 0 24px;
+  color: var(--form-text);
+  text-align: center;
+}
+
+form label {
+  display: block;
+  margin: 16px 0 8px;
+  color: var(--form-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+form input,
+form textarea,
+form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid var(--form-border);
+  border-radius: 10px;
+  outline: none;
+  background: var(--form-bg);
+  color: var(--form-text);
+  font: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  border-color: var(--form-primary);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #9ca3af;
+}
+
+form button,
+form input[type="submit"] {
+  width: 100%;
+  margin-top: 24px;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--form-primary), var(--form-primary-dark));
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.24);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+form button:hover,
+form input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(79, 70, 229, 0.28);
+}
+
+form button:active,
+form input[type="submit"]:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  form {
+    margin: 24px auto;
+    padding: 24px 18px;
+  }
+}
+
